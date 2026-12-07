@@ -47,6 +47,30 @@
         <div id="appliedJobsList" class="jobs-list"></div>
       </section>
 
+      <section id="searchChatView" class="view hidden">
+        <section class="page-header"><div class="eyebrow">SEARCH ASSISTANT</div><h2>Search Chat</h2><p>Tell your BA agent which jobs to find next.</p></section>
+        <section class="panel search-chat-panel">
+          <div class="search-chat-heading"><strong>Change my job search</strong><span id="searchChatStatus" class="subtle" role="status">Checking account…</span></div>
+          <p class="subtle">Use everyday language to update your next scheduled BA search. This is a guided preference chat, not live AI.</p>
+          <div id="searchChatMessages" class="search-chat-messages" role="log" aria-label="Your search instructions" aria-live="polite"></div>
+          <div class="search-chat-examples">
+            <button type="button" class="search-example" data-search-chat-example="Focus more on Business Systems Analyst and Dynamics 365 roles.">More systems BA</button>
+            <button type="button" class="search-example" data-search-chat-example="Include roles paying at least $90K, not just $100K.">Include $90K+</button>
+            <button type="button" class="search-example" data-search-chat-example="Prioritize financial services and insurance Business Analyst roles.">Finance and insurance</button>
+            <button type="button" class="search-example" data-search-chat-example="Remote only.">Remote only</button>
+          </div>
+          <form id="searchChatForm" class="search-chat-form">
+            <label for="searchChatInput">What should the agent look for?</label>
+            <textarea id="searchChatInput" rows="3" maxlength="260" placeholder="Find more mid-level BA roles in finance. Avoid advanced SQL requirements." required></textarea>
+            <button class="primary-btn full" type="submit">Save to my search</button>
+          </form>
+          <p id="searchChatFeedback" class="search-chat-feedback" role="status"></p>
+          <div class="search-chat-handoff">
+            <button id="searchChatOpenChatGPT" type="button" class="ghost-btn">Discuss in ChatGPT</button>
+            <p class="subtle">Copies your requests and opens ChatGPT so you can paste them. It does not automatically send a message.</p>
+          </div>
+        </section>
+      </section>
       <section id="criteriaView" class="view hidden">
         <section class="page-header"><div class="eyebrow">YOUR CRITERIA</div><h2>Job preferences</h2><p>These filters change what you see. The daily search follows your Business Analyst profile in the agent configuration.</p></section>
         <div id="syncPanelMount"></div>
@@ -77,7 +101,7 @@
       </section>
     </main>
 
-    <nav class="bottom-nav" aria-label="App navigation"><button type="button" class="nav-item active" data-view="today">Today</button><button type="button" class="nav-item" data-view="saved">Saved</button><button type="button" class="nav-item" data-view="applied">Applied</button><button type="button" class="nav-item" data-view="criteria">Criteria</button><button type="button" class="nav-item" data-view="resumes">Resumes</button></nav>
+    <nav class="bottom-nav" aria-label="App navigation"><button type="button" class="nav-item active" data-view="today">Today</button><button type="button" class="nav-item" data-view="saved">Saved</button><button type="button" class="nav-item" data-view="applied">Applied</button><button type="button" class="nav-item" data-view="searchChat">Search Chat</button><button type="button" class="nav-item" data-view="criteria">Criteria</button><button type="button" class="nav-item" data-view="resumes">Resumes</button></nav>
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -105,5 +129,6 @@
   <script src="custom-jobs.js"></script>
   <script src="applied-search.js"></script>
   <script src="sync-hardening.js"></script>
+  <script src="search-chat.js"></script>
 </body>
 </html>
