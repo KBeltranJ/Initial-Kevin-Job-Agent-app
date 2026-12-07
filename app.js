@@ -167,7 +167,7 @@ saveCriteria.addEventListener("click",()=>{
 refreshJobs.addEventListener("click",loadJobs);
 
 function showView(name){
-  const map={today:"todayView",saved:"savedView",applied:"appliedView",criteria:"criteriaView",resumes:"resumesView"};
+  const map={today:"todayView",saved:"savedView",applied:"appliedView",searchChat:"searchChatView",criteria:"criteriaView",resumes:"resumesView"};
   Object.values(map).forEach(id=>$(id).classList.add("hidden"));$(map[name]||map.today).classList.remove("hidden");
   document.querySelectorAll(".nav-item").forEach(btn=>btn.classList.toggle("active",btn.dataset.view===name));
   if(name==="resumes")refreshResumeLibrary();
