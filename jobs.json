@@ -1,20 +1,7 @@
 {
-  "updatedAt": "2026-12-17T13:35:45Z",
+  "updatedAt": "2026-12-18T13:20:05Z",
   "source": "daily-chatgpt-search",
   "jobs": [
-    {
-      "id": "sony-music-business-solutions-specialist-pdego-8805856002",
-      "title": "Business Solutions Specialist - PDEGO",
-      "company": "Sony Music Entertainment",
-      "location": "New York, NY — office-based",
-      "salary": "$100,000–$110,000",
-      "fit": 89,
-      "resume": "D",
-      "track": "BSA",
-      "why": "Original employer posting accessible Dec 17; requirements elicitation, governed low-code workflows, integration specifications, testing and training align with documented CRM automation.",
-      "gap": "Requests 2–5 years of enterprise business/systems analysis and hands-on governed low-code administration; Airtable is nice-to-have.",
-      "applyUrl": "https://careers.sonymusic.com/jobs/8805856002"
-    },
     {
       "id": "haugland-group-business-systems-analyst-melville",
       "title": "Business Systems Analyst",
@@ -24,22 +11,9 @@
       "fit": 85,
       "resume": "D",
       "track": "BSA",
-      "why": "Original full-time employer application accessible Dec 17; requirements, process mapping, migration, UAT and documentation align with documented work.",
+      "why": "Original full-time employer description and application accessible Dec 18; requirements, process mapping, migration, UAT and documentation align with documented work.",
       "gap": "Desired construction workflows, ERP (Viewpoint/Procore/HCSS), and Power BI/Crystal Reports proficiency are not demonstrated; no explicit minimum years or degree listed.",
       "applyUrl": "https://jobs.miter.com/haugland-group-llc/business-systems-analyst-ny-melville/apply"
-    },
-    {
-      "id": "success-academy-crm-business-analyst-5455769008",
-      "title": "CRM Business Analyst",
-      "company": "Success Academy Charter Schools",
-      "location": "New York, NY — hybrid, Tue–Thu on-site",
-      "salary": "$115,000–$125,000",
-      "fit": 81,
-      "resume": "D",
-      "track": "BSA",
-      "why": "Original Greenhouse application active Dec 17; CRM requirements, user stories, testing, reporting and training align with Dynamics 365 experience.",
-      "gap": "Requires 3–5 years in Salesforce/HubSpot/equivalent CRM or related analyst roles and specified degree or equivalent combination; Salesforce/HubSpot not demonstrated.",
-      "applyUrl": "https://job-boards.greenhouse.io/successacademycharterschool/jobs/5455769008"
     }
   ]
 }
