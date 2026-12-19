@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T13:20:05Z",
+  "updatedAt": "2026-12-19T13:33:08Z",
   "source": "daily-chatgpt-search",
   "jobs": [
     {
@@ -11,7 +11,7 @@
       "fit": 85,
       "resume": "D",
       "track": "BSA",
-      "why": "Original full-time employer description and application accessible Dec 18; requirements, process mapping, migration, UAT and documentation align with documented work.",
+      "why": "Requirements elicitation, process mapping, data mapping, UAT and documentation align with documented work; employer description and full-time application rechecked.",
       "gap": "Desired construction workflows, ERP (Viewpoint/Procore/HCSS), and Power BI/Crystal Reports proficiency are not demonstrated; no explicit minimum years or degree listed.",
       "applyUrl": "https://jobs.miter.com/haugland-group-llc/business-systems-analyst-ny-melville/apply"
     }
